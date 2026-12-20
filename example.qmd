@@ -1,0 +1,9 @@
+---
+title: "VeerSwap Address Guard Example"
+---
+
+Validate multi-chain addresses inline in Quarto documents:
+
+- Ethereum: {{< crypto-addr ETH 0x742d35Cc6634C0532925a3b844Bc454e4438f44e >}}
+- Bitcoin: {{< crypto-addr BTC bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4 >}}
+- XRP: {{< crypto-addr XRP rEb8TK3gBgk5auZkwc6sHnwrGVJH8DuaLh >}}
